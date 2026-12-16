@@ -10,8 +10,8 @@ var SITE_SETTINGS = {
   // e.g. "https://order.explocafe.com.au/canberra-city". Leave "" for "coming soon".
   // To add a new location later, copy one line in this list and in "locations" below.
   orderLinks: {
-    "canberra-city": "",
-    "fyshwick": ""
+    "canberra-city": "https://the-explo-canberra-city.square.site",
+    "fyshwick": "https://theexplofyshwick.square.site"
   },
   // The choices shown when someone taps "Order online"
   locations: [
